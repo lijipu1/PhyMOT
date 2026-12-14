@@ -1,0 +1,4 @@
+# Clean native CARLA architecture; no legacy module switches.
+SUPER_CONFIG_PATH: ../MOTIP/configs/r50_deformable_detr_motip_dancetrack.yaml
+NUM_CLASSES: 4
+DEVICE: cpu
